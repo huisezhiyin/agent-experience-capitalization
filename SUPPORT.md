@@ -1,6 +1,6 @@
 # Support
 
-Agent Experience Capitalization is an early-stage open source prototype.
+Agent Experience Capitalization is an early-stage source-available prototype.
 
 ## Where To Ask
 

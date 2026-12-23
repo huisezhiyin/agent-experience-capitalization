@@ -1,6 +1,6 @@
 # Agent Experience Capitalization
 
-[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 [![Status](https://img.shields.io/badge/status-pre--1.0-orange.svg)](GOVERNANCE.md)
 [![Codex Skill](https://img.shields.io/badge/Codex%20Skill-ready-brightgreen.svg)](skills/expcap/SKILL.md)
@@ -592,4 +592,6 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-Apache-2.0. See [LICENSE](LICENSE).
+[MITNC-1.0](LICENSE) (MIT + NO CLAUDE). Third-party materials retain their own terms.
+
+Earlier versions through [`702a703`](https://github.com/huisezhiyin/agent-experience-capitalization/blob/702a7036694d7f78ce635a517ca673b9e4276a27/LICENSE) retain their Apache-2.0 terms.

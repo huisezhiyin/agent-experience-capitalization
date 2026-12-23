@@ -42,4 +42,4 @@ If you do not need Milvus Lite locally, install without extras:
 ## License
 
 By contributing, you agree that your contributions are licensed under the
-Apache License 2.0.
+[MITNC-1.0](LICENSE) license.
